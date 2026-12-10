@@ -1,0 +1,320 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f7f7f7;
+    color: #111;
+    line-height: 1.6;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .logo {
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: #111;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 0.95rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #111;
+    color: #fff;
+}
+
+/* ---------------- HERO IMAGE ---------------- */
+
+.hero {
+    position: relative;
+    max-width: 1100px;
+    margin: 1.5rem auto 2rem;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.hero img {
+    width: 100%;
+    display: block;
+    height: 380px;
+    object-fit: cover;
+    filter: saturate(1.1);
+}
+
+.hero-text {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 2.5rem 2.5rem 2.8rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0.0));
+    color: #fff;
+    white-space: nowrap;
+}
+
+.hero-text h1 {
+    font-size: 1.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.hero-text p {
+    max-width: 520px;
+    font-size: 0.98rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.4rem;
+    border-radius: 999px;
+    background-color: #ffffff;
+    color: #111;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ---------------- MAIN CONTENT ---------------- */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto 3rem;
+    padding: 0 1.5rem;
+}
+
+.intro,
+.page-header {
+    margin: 2rem 0 1.5rem;
+}
+
+.intro h2,
+.page-header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.intro p,
+.page-header p {
+    max-width: 700px;
+    color: #444;
+}
+
+.intro {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro p {
+    max-width: 100%;
+    width: 100%;
+    white-space: normal;
+}
+
+/* ---------------- TABLES ---------------- */
+
+.table-section {
+    margin: 2rem 0;
+}
+
+.table-section h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    font-size: 0.95rem;
+}
+
+thead {
+    background-color: #111;
+    color: #fff;
+}
+
+th,
+td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* ---------------- PHENOMENA GRID ---------------- */
+
+.phenomena-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.phenomena-grid article {
+    background-color: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    padding-bottom: 1rem;
+}
+
+.phenomena-grid img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.phenomena-grid h2 {
+    font-size: 1.1rem;
+    margin: 0.8rem 1rem 0.3rem;
+}
+
+.phenomena-grid p {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0 1rem 0.6rem;
+}
+
+.link-more {
+    display: inline-block;
+    margin: 0 1rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: #111;
+    border-bottom: 1px solid #111;
+    padding-bottom: 0.1rem;
+}
+
+/* ---------------- CONTENT PAGES ---------------- */
+
+.content {
+    margin: 1.5rem 0;
+}
+
+.feature-image {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 1rem;
+}
+
+.content p {
+    margin-bottom: 0.8rem;
+    color: #333;
+}
+
+/* ---------------- LINKS SECTION ---------------- */
+
+.links-section {
+    margin: 2rem 0;
+}
+
+.links-section ul {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+.links-section li {
+    margin-bottom: 0.4rem;
+}
+
+.links-section a {
+    color: #111;
+    text-decoration: none;
+    border-bottom: 1px solid #111;
+    padding-bottom: 0.05rem;
+    font-size: 0.95rem;
+}
+
+.link-back {
+    font-size: 0.9rem;
+}
+
+.video-section {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.video-section h2 {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+}
+
+.video-button {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    transition: opacity 0.2s ease;
+}
+
+.video-button:hover {
+    opacity: 0.7;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+    border-top: 1px solid #e5e5e5;
+    padding: 1rem 1.5rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #777;
+    background-color: #ffffff;
+}
+
+.identity-icon {
+  width: 80px;
+  display: block;
+  margin: 0 auto 1.5rem auto;
+  opacity: 0.9;
+}
+

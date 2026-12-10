@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists</title>
+    <style>
+       table {
+        width: 70%;
+        margin:auto;
+        border-collapse: collapse;
+        font-family: Arial, Helvetica, sans-serif;
+       } 
+
+       th,td{
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+       }
+
+       th{
+        background-color: dodgerblue;
+        color: white;
+       }
+
+       tr:nth-child(even){
+        background-color: aliceblue;
+       }
+       h3{
+        text-align: center;
+       }
+       .k{
+        background-color: gold;
+       }
+    </style>
+</head>
+
+<body>
+  <h1 style="color: darkred;">Λίστες</h1> 
+  <h2 style="color: blue;">Λίστα με κουκίδες</h2>
+  <h3>Μαθήματα</h3>
+  <ul>
+    <li>Κοινωνικά Μέσα</li>
+    <li>Ψηφιακά Μέσα</li>
+  </ul>
+  <h2 style="color: blue;">Λίστα με άλλο σύμβολο</h2>
+  <h3>Είδη συμβόλων</h3>
+<ul style="list-style-type: square;">
+    <li>disc</li>
+    <li>circle</li>
+  </ul>
+  <hr>
+<h2 style="color: blue;">Λίστα με αριθμούς</h2>
+<h3>Εργαστήρια Πληροφορικής</h3>
+<ol>
+    <li>Εργαστήριο 207</li>
+    <li>Εργαστήριο 208</li>
+</ol>
+<h2 style="color: blue;">Λίστα με αριθμούς σε άλλη μορφή</h2>
+<h3>Αίθουσες Θεωρίας - Δοκιμάστε a, A, I, i</h3>
+<ol style="list-style-type: lower-roman;">
+<li>Αίθουσα 103</li>
+<li>Αίθουσα 104</li>
+</ol>
+<h2 style="color: blue;">Λίστα αριθμών με άλλη εκκίνηση</h2>
+<h3>Αίθουσες Θεωρίας - Δοκιμάστε a, A, I, i</h3>
+<ol type="i" start="3">
+<li>Αίθουσα 105</li>
+<li>Αίθουσα 106</li>
+</ol>
+<hr>
+<h2 style="color: blue;">Λίστα μέσα σε λίστα</h2>
+<h3>Εξάμηνα - Αλλάξτε τους τύπους των λιστών</h3>
+<ol>
+    <li>Ακαδημαϊκό Έτος 2025-2026</li>
+    <ol type="a">
+        <li>Εξάμηνο Α</li>
+        <li>Εξάμηνο B</li>
+    </ol>
+    <li>Ακαδημαϊκό Έτος 2026-2027</li>
+    <ol type="I">
+        <li>Εξάμηνο Γ</li>
+        <li>Εξάμηνο Δ</li>
+    </ol>
+</ol>
+</body>
+</html>
+
+<h1 style="color: brown;">Εικόνα</h1>
+<img src="starfish.jpg" alt="starfish" width="300" height="100"><br>
+<img src="C:\Users\DELL\Desktop\EKSAMHNO B\MATHIMATA\HTML(E)\seaside.jpg" alt="seaside">
+
+<h1 style="color:brown">Σύνδεσμος</h1>
+<a href="https://www.w3schools.com/html/html_links.asp">w3schools</a><br>
+
+<a href="https://www.w3schools.com/html/html_links.asp">
+<img src="C:\Users\DELL\Desktop\EKSAMHNO B\MATHIMATA\HTML(E)\seaside.jpg" alt="seaside">
+</a>
+<hr>
+<section>
+<h1>Πίνακας</h1>
+<h2>Βαθμολογία</h2>
+<h3>Βαθμολογία Μαθητών</h3>
+<table>
+    <tr>
+        <th>Μαθητής</th>
+        <th>Ψηφιακά Μέσα</th>
+        <th>Κοινωνικά Δίκτυα</th>
+        <th>Σχεδίαση Ιστοσελίδων</th>
+    </tr>
+    <tr>
+        <td>Νικολαιδης Γιάννης</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Μανουσαρίδου Μαρία</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Μανούσης Νικος</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Κυριακίδου Ελένη</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+    </tr>
+</table>
+</section>
+
+<h3>Εργαστήριο και Θεωρία Μαθημάτων</h3>
+
+<table>
+    <tr>
+        <th>Μαθητής</th>
+        <th colspan="2">Κοινωνικά Δίκτυα</th>
+        <th colspan="2">Σχεδίαση Ιστοσελίδων</th>
+    </tr>
+
+    <tr>
+        <td></td>
+        <td class="k">Εργαστήριο</td>
+        <td class="k" >Θεωρία</td>
+        <td class="k">Εργαστήριο</td>
+        <td class="k">Θεωρία</td>
+    </tr>
+
+    <tr>
+        <td>Νικολαιδης Γιάννης</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Μανουσαρίδου Μαρία</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Μανούσης Νικος</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Κυριακίδου Ελένη</td>
+        <td>18</td>
+        <td>17</td>
+        <td>19</td>
+        <td>19</td>
+    </tr>
+</table>
+</section>
+
+<section>
+    <h3>Βαθμολογίες Εξαμήνων</h3>
+    <table>
+        <tr>
+        <th>Μαθητής</th>
+        <th>Εξάμηνα</th>
+        <th>Κοινωνικά Δίκτυα</th>
+        <th>Σχεδίαση Ιστοσελίδων</th>
+        </tr>
+
+        <tr>
+        <td rowspan="2">Νικολαιδης Γιάννης</td>
+        <td>A</td>
+        <td>17</td>
+        <td>19</td>
+        </tr>
+        <tr>
+        <td>Β</td>
+        <td>20</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td rowspan="2">Μανουσαρίδου Μαρία</td>
+        <td>A</td>
+        <td>17</td>
+        <td>19</td>
+        </tr>
+        <tr>
+        <td>Β</td>
+        <td>20</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td rowspan="2">Μανούσης Νικος</td>
+        <td>A</td>
+        <td>17</td>
+        <td>19</td>
+        </tr>
+        <tr>
+        <td>Β</td>
+        <td>20</td>
+        <td>18</td>
+    </tr>
+    </table>
+</section>
+<hr>
+
+<details>
+    <summary>Sophia</summary>
+    <p>Nice</p>
+    <p>Beautiful</p>
+    <p>smart</p>
+</details>
+<hr>
+
+<h1 style="color: blue;">Λιστες</h1>
+<ul>
+    <li>κοινωνικα μεσα</li>
+</ul>
+<ul style="list-style-type: square;">
+    <li>κοινωνικα μεσα</li>
+</ul>
+
+<ol>
+    <li>e207</li>
+</ol>
+
+<ol style="list-style-type:lower-roman";>
+    <li>e103</li>
+</ol>
+
+<ol type="i" start="5">
+    <li>e209</li>
+</ol>
+
+<ol>
+    <li>ak1</li>
+    <ol type="a">
+        <li>ea</li>
+        <li>eb</li>
+    </ol>
+    <li>ak2</li>
+</ol>
+<hr>
+<img src="starfish.jpg" alt="starfish" height="100" width="100">
+<br>
+<a href="https://www.w3schools.com/html/html_challenges_lists.asp">w3school</a>
+<br>
+
+<table>
+    <tr>
+    <th>Mathitis</th>
+    <th>pm</th>
+    <th>am</th>
+    </tr>
+    <tr>
+    <td rowspan="2">nic</td>
+    <td>a</td>
+    <td>18</td>
+    </tr>
+    <tr>
+    <td>b</td>
+    <td>18</td>
+    </tr>
+</table>
